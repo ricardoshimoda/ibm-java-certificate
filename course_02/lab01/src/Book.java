@@ -48,4 +48,14 @@ public class Book  implements Cloneable{
         return "Title - " + this.title + "\nAuthor - "
             + this.author + "\nPrice - "+ String.format("%.2f", this.price);
     }
+
+    public boolean equals(Object obj) {
+        if (obj instanceof Book) {
+            Book book = (Book) obj;
+            return this.title.equals(book.title) &&
+                this.author.equals(book.author) &&
+                this.price == book.price;
+        }
+        return false;
+    }
 }
