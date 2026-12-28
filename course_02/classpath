@@ -3,3 +3,4 @@
  export CLASSPATH=$CLASSPATH:~/projects/ibm-java-certificate/course_02/lab03_interfaces/classes
  export CLASSPATH=$CLASSPATH:~/projects/ibm-java-certificate/course_02/lab04_array/classes
  export CLASSPATH=$CLASSPATH:~/projects/ibm-java-certificate/course_02/lab05_hashmap/classes
+ export CLASSPATH=$CLASSPATH:~/projects/ibm-java-certificate/course_02/lab06_localdate/classes
